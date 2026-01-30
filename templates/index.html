@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Temperature Conversion App</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="app-wrapper">
+    <div class="card">
+        <h1>Temperature Converter</h1>
+        <p class="subtitle">Convert Celsius, Fahrenheit & Kelvin instantly</p>
+
+        <div class="input-group">
+            <label>Temperature Value</label>
+            <input type="number" id="temperature" placeholder="Enter value">
+        </div>
+
+        <div class="input-group">
+            <label>Unit</label>
+            <select id="unit">
+                <option value="C">Celsius (°C)</option>
+                <option value="F">Fahrenheit (°F)</option>
+                <option value="K">Kelvin (K)</option>
+            </select>
+        </div>
+
+        <button onclick="convertTemp()">Convert</button>
+
+        <div id="result" class="result-box"></div>
+    </div>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
